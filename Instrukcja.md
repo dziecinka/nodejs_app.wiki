@@ -5,7 +5,7 @@
 `https://github.com/dziecinka/nodejs_app/blob/master/.htaccess `
 
 
-3. Zamień porty na docelowe 
+`3. Zamień porty na docelowe `
 
 4. Start aplikacji  
 `pm2 start app.js`
