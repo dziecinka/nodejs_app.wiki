@@ -1,0 +1,1 @@
+Statyczne pliki należy wgrywać do katalogu /domains/nazwadomeny.pl/public_html 
