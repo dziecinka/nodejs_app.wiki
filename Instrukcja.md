@@ -8,4 +8,4 @@
 3. Zamień porty na docelowe 
 
 4. Start aplikacji  
-pm2 start app.js
+`pm2 start app.js`
